@@ -8,7 +8,7 @@
   "weather": {
     "category": "cloudy",
     "summary": "흐림",
-    "temperature_c": 2,
+    "temperature_c": 1,
     "note": "흐린 날이라 이동과 식사 균형이 좋은 식당을 골랐습니다."
   },
   "restaurants": [
@@ -60,31 +60,6 @@
       "price_level": "보통",
       "party_size_min": 1,
       "party_size_max": 4,
-      "is_active": 1
-    },
-    {
-      "external_id": "kakao-700191547",
-      "kakao_place_id": "700191547",
-      "name": "청담동마녀김밥 서울시청점",
-      "category": "음식점 > 분식",
-      "address": "서울 중구 을지로1가 192-11",
-      "road_address": "서울 중구 을지로 6",
-      "phone": "02-318-9890",
-      "place_url": "http://place.map.kakao.com/700191547",
-      "x": "126.97913709034425",
-      "y": "37.565476399336774",
-      "distance_m": 31,
-      "source": "kakao",
-      "main_menu": "김밥",
-      "estimated_calories": 520,
-      "indoor_score": 4,
-      "spicy_score": 2,
-      "soup_score": 2,
-      "noodle_score": 2,
-      "rice_score": 2,
-      "price_level": "보통",
-      "party_size_min": 1,
-      "party_size_max": 2,
       "is_active": 1
     },
     {
@@ -988,31 +963,6 @@
       "is_active": 1
     },
     {
-      "external_id": "kakao-1420731397",
-      "kakao_place_id": "1420731397",
-      "name": "온점 을지로점",
-      "category": "음식점 > 한식 > 육류,고기",
-      "address": "서울 중구 을지로1가 87",
-      "road_address": "서울 중구 을지로 29",
-      "phone": "0507-1489-8970",
-      "place_url": "http://place.map.kakao.com/1420731397",
-      "x": "126.981024818256",
-      "y": "37.5664885363665",
-      "distance_m": 169,
-      "source": "kakao",
-      "main_menu": "백반",
-      "estimated_calories": 700,
-      "indoor_score": 4,
-      "spicy_score": 2,
-      "soup_score": 2,
-      "noodle_score": 2,
-      "rice_score": 2,
-      "price_level": "보통",
-      "party_size_min": 2,
-      "party_size_max": 8,
-      "is_active": 1
-    },
-    {
       "external_id": "kakao-1631616892",
       "kakao_place_id": "1631616892",
       "name": "거궁 을지로점",
@@ -1088,6 +1038,31 @@
       "is_active": 1
     },
     {
+      "external_id": "kakao-1420731397",
+      "kakao_place_id": "1420731397",
+      "name": "온점 을지로점",
+      "category": "음식점 > 한식 > 육류,고기",
+      "address": "서울 중구 을지로1가 87",
+      "road_address": "서울 중구 을지로 29",
+      "phone": "0507-1489-8970",
+      "place_url": "http://place.map.kakao.com/1420731397",
+      "x": "126.981024818256",
+      "y": "37.5664885363665",
+      "distance_m": 169,
+      "source": "kakao",
+      "main_menu": "백반",
+      "estimated_calories": 700,
+      "indoor_score": 4,
+      "spicy_score": 2,
+      "soup_score": 2,
+      "noodle_score": 2,
+      "rice_score": 2,
+      "price_level": "보통",
+      "party_size_min": 2,
+      "party_size_max": 8,
+      "is_active": 1
+    },
+    {
       "external_id": "kakao-252545624",
       "kakao_place_id": "252545624",
       "name": "스시카세 롯데백화점 본점",
@@ -1136,6 +1111,31 @@
       "party_size_min": 2,
       "party_size_max": 8,
       "is_active": 1
+    },
+    {
+      "external_id": "kakao-21235570",
+      "kakao_place_id": "21235570",
+      "name": "부추밭 무교점",
+      "category": "음식점 > 한식",
+      "address": "서울 중구 다동 155",
+      "road_address": "서울 중구 남대문로9길 40",
+      "phone": "02-757-9460",
+      "place_url": "http://place.map.kakao.com/21235570",
+      "x": "126.98021423066655",
+      "y": "37.567043416770964",
+      "distance_m": 171,
+      "source": "kakao",
+      "main_menu": "백반",
+      "estimated_calories": 700,
+      "indoor_score": 4,
+      "spicy_score": 2,
+      "soup_score": 2,
+      "noodle_score": 2,
+      "rice_score": 2,
+      "price_level": "보통",
+      "party_size_min": 1,
+      "party_size_max": 4,
+      "is_active": 1
     }
   ],
   "recommendations": [
@@ -1152,7 +1152,7 @@
       "place_url": "http://place.map.kakao.com/7553256",
       "address": "서울 중구 을지로 16",
       "score": 8.1,
-      "reason": "무난한 날씨라 평소 점심으로 먹기 편한 메뉴를 반영했습니다. / 최근 방문 후 168일 지나 다시 가도 부담이 적습니다. / 2명 식사에 비교적 잘 맞는 곳입니다. / 기준 주소에서 약 1m 거리입니다.",
+      "reason": "무난한 날씨라 평소 점심으로 먹기 편한 메뉴를 반영했습니다. / 최근 방문 후 169일 지나 다시 가도 부담이 적습니다. / 2명 식사에 비교적 잘 맞는 곳입니다. / 기준 주소에서 약 1m 거리입니다.",
       "total_visits": 2,
       "recommendation_type": "다시 가도 좋은 곳"
     },
@@ -1174,23 +1174,6 @@
       "recommendation_type": "새로운 후보"
     },
     {
-      "id": "kakao-700191547",
-      "name": "청담동마녀김밥 서울시청점",
-      "category": "음식점 > 분식",
-      "distance_m": 31,
-      "price_level": "보통",
-      "main_menu": "김밥",
-      "estimated_calories": 520,
-      "party_size_min": 1,
-      "party_size_max": 2,
-      "place_url": "http://place.map.kakao.com/700191547",
-      "address": "서울 중구 을지로 6",
-      "score": 5.77,
-      "reason": "무난한 날씨라 평소 점심으로 먹기 편한 메뉴를 반영했습니다. / 아직 선택 기록이 적어서 새로운 후보로 올렸습니다. / 2명 식사에 비교적 잘 맞는 곳입니다. / 기준 주소에서 약 31m 거리입니다.",
-      "total_visits": 0,
-      "recommendation_type": "추가 후보"
-    },
-    {
       "id": "kakao-1505045531",
       "name": "담솥 시청점",
       "category": "음식점 > 한식",
@@ -1204,6 +1187,23 @@
       "address": "서울 중구 을지로 6",
       "score": 5.76,
       "reason": "무난한 날씨라 평소 점심으로 먹기 편한 메뉴를 반영했습니다. / 아직 선택 기록이 적어서 새로운 후보로 올렸습니다. / 2명 식사에 비교적 잘 맞는 곳입니다. / 기준 주소에서 약 34m 거리입니다.",
+      "total_visits": 0,
+      "recommendation_type": "추가 후보"
+    },
+    {
+      "id": "kakao-21537074",
+      "name": "명동칼국수 서울시청점",
+      "category": "음식점 > 한식 > 국수 > 명동칼국수",
+      "distance_m": 37,
+      "price_level": "보통",
+      "main_menu": "칼국수",
+      "estimated_calories": 600,
+      "party_size_min": 1,
+      "party_size_max": 4,
+      "place_url": "http://place.map.kakao.com/21537074",
+      "address": "서울 중구 을지로 지하 12",
+      "score": 5.76,
+      "reason": "무난한 날씨라 평소 점심으로 먹기 편한 메뉴를 반영했습니다. / 아직 선택 기록이 적어서 새로운 후보로 올렸습니다. / 2명 식사에 비교적 잘 맞는 곳입니다. / 기준 주소에서 약 37m 거리입니다.",
       "total_visits": 0,
       "recommendation_type": "추가 후보"
     }
@@ -1284,6 +1284,6 @@
   ],
   "sheet_url": "https://docs.google.com/spreadsheets/d/1ZdSoj2x0H2L-KWMzU7yo5Pp9WfnyBbxxnoHF3Y7bVyw",
   "warning": "",
-  "generated_at": "2026-12-30T12:56:14.324832+09:00",
-  "updated_for_date": "2026-12-30"
+  "generated_at": "2026-12-31T13:03:20.470195+09:00",
+  "updated_for_date": "2026-12-31"
 }
